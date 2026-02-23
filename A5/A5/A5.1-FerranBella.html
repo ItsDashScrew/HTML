@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ca" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulari 1</title>
+    <style>
+        body{
+            background-color: beige;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<h1>Alta Usuari</h1>
+<img src="ico.jpg" alt="User icon" width="200" height="200">
+
+<form action="thanks.html" method="post">
+    <div>
+        <label for="nom">Escriu el teu nom: </label>
+        <input type="text" name="nom" id="nom" maxlength="20" size="10" value="Nom"/>
+    </div>
+    <div>
+        <label for="contrasenya">Escriu la teva contrasenya: </label>
+        <input type="password" name="nom" id="contrasenya" />
+    </div>
+
+    <div>
+        <label for="Mail"> Escriu el teu Mail</label>
+        <input type="Mail" Name="Mail"  id="Mail" />
+    </div>
+    <div>
+        <label for="date"> data de nacimient </label>
+        <input type="date" name="date" id="date" />
+    </div>
+    <div>
+        <label for="Usuari">Usuari</label>
+        <input type="text" name="Usuari" id="Usuari" />
+    </div>
+    <div>
+        <label for="password">Altre vegada</label>
+        <input type="password" name="password" id="password" />
+    </div>
+    <div>
+        <input type=checkbox id="box1" name="Condicions" value="condicions">
+        <label for="box1"> Acepto les condicions d'us</label> <br>
+    </div>
+    <hr>
+    <div>
+        <input type="submit" value="Enviar les dades al servidor" />
+    </div>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulari 2</title>
+    <style>
+        body{
+            background-color: beige;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<form action="thanks.html" method="post">
+
+    <p>Quin es el teu destí preferit d'Europa</p>
+    <label for="paris">PARIS</label>
+    <input type="radio" name="pais" id="paris" value="checked"> <br>
+
+    <label for="Londres">LONDRES</label>
+    <input type="radio" name="pais" id="Londres" value="checked"> <br>
+
+    <label for="Roma">ROMA</label>
+    <input type="radio" name="pais" id="Roma" value="checked"> <br>
+
+    <p>Perqué?</p>
+    <input type="text">
+
+
+    <fieldset>
+    <legend>Transport</legend>
+    <p>Pots anar amb:</p>
+    <label for="cotxe">COTXE</label>
+    <input  type="checkbox" name="cotxe" id="cotxe" value="checked"> <br>
+
+    <label for="avió">AVIÓ</label>
+    <input  type="checkbox" name="avió" id="avió" value="checked"> <br>
+
+    <label for="bus">BUS</label>
+    <input  type="checkbox" name="bus" id="bus" value="checked"> <br>
+    </fieldset>
+    <textarea></textarea>
+
+    <p>Nombre de viatgers</p>
+    <select>
+        <option>1 adult</option>
+        <option>2 Adults</option>
+        <option>3 adults</option>
+        <option>4 adults</option>
+    </select> <br><br>
+    <button>Enviar</button>
+
+</form>
+</body>
+</html>
